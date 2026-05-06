@@ -1,5 +1,7 @@
 # 💸 SpendSee — Smart Financial Analyzer
 
+🌐 **Live Demo:** [spendsee-aran.streamlit.app](https://spendsee-aran.streamlit.app)
+
 > AI-powered personal finance dashboard that turns raw bank statements into actionable insight — with auto-categorization, anomaly detection, savings forecasting, and a built-in AI financial advisor.
 
 [![Python](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
